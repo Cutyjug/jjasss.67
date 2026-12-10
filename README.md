@@ -6,12 +6,12 @@ Mostly AI, with an original council of 6 humans only.
 
 ## Feudatories (equal in power)
 
-- J-Javed
-- J-Johny
-- A-Aditya
-- S-Sarvesh
-- S-Shreyansh
-- S-Shashwat
+- Javed
+- Johny
+- Aditya
+- Sarvesh
+- Shreyansh
+- Shashwat
 
 ## Run locally
 
