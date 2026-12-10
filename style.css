@@ -127,3 +127,10 @@ footer {
   border-top: 1px solid var(--border);
   font-size: 0.9rem;
 }
+
+.logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto 20px;
+}
