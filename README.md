@@ -4,14 +4,14 @@
 A company of plumbers, builders, thinkers, landlords and automators.
 Mostly AI, with an original council of 6 humans only.
 
-## Feudatories (equal in power)
+## The Six Suzerains (equal in power)
 
-- J-Javed
-- J-Johny
-- A-Aditya
-- S-Sarvesh
-- S-Shreyansh
-- S-Shashwat
+- Javed
+- Johnny
+- Aaditya
+- Sarvesh
+- Shreyansh
+- Shashwat
 
 ## Run locally
 
